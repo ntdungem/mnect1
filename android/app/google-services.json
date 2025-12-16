@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657640722164",
+    "project_id": "mnect01",
+    "storage_bucket": "mnect01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657640722164:android:1f4d1daa455278450118a1",
+        "android_client_info": {
+          "package_name": "com.example.mnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1r00fioT23LLB_5kqJT9E-ZaL7Mi1nYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
